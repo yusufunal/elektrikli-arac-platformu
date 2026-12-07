@@ -2,8 +2,8 @@
 
 > Web Programlama (MBLP213) dönem sonu projesi · İstanbul Arel Üniversitesi · 2026-2027 Güz
 >
-> 🔗 **Canlı site:** https://KULLANICIADI.github.io/elektrikli-arac-platformu/
-> 📁 **Depo:** https://github.com/KULLANICIADI/elektrikli-arac-platformu
+> 🔗 **Canlı site:** https://yusufunal.github.io/elektrikli-arac-platformu/
+> 📁 **Depo:** https://github.com/yusufunal/elektrikli-arac-platformu
 > 👤 **Öğrenci:** Yusuf Ünal · 251030070
 
 ## Amaç
