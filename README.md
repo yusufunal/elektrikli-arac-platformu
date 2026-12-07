@@ -4,7 +4,7 @@
 >
 > 🔗 **Canlı site:** https://KULLANICIADI.github.io/elektrikli-arac-platformu/
 > 📁 **Depo:** https://github.com/KULLANICIADI/elektrikli-arac-platformu
-> 👤 **Öğrenci:** Adınız Soyadınız · Numaranız
+> 👤 **Öğrenci:** Yusuf Ünal · 251030070
 
 ## Amaç
 
